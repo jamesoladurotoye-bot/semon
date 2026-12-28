@@ -42,6 +42,9 @@ SUPPORT_OPTIONS = {
     "deposit": "Deposit",
     "api_reset": "API Reset",
     "transfer_error": "Transfer Error",
+    "deposit": "Deposit",
+    "troubleshoot_wallet": "Troubleshoot Wallet",
+    "vailt_process": "Vault Process",
     "other_processes": "Other Processes",
 }
 
